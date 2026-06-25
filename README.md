@@ -21,7 +21,7 @@
 
 ### 1. Клонирование репозитория
 ```bash
-git clone [https://github.com/твой_логин/имя_репозитория.git](https://github.com/твой_логин/имя_репозитория.git)
+git clone https://github.com/IskhakM/whatsapp-distribution
 cd имя_репозитория
 ```
 
