@@ -1,4 +1,4 @@
 venv/
 .mypy_cache/
 .env
-main_tabe.xlsx
+*.xlsx
